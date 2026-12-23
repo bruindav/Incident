@@ -1,0 +1,32 @@
+{
+  "id": "/Incident/",
+  "name": "Incidenten Registratie",
+  "short_name": "Incidenten",
+  "description": "Incidenten Registratie - Operationeel Portaal Scheepvaart (prototype)",
+  "lang": "nl",
+  "start_url": "/Incident/",
+  "scope": "/Incident/",
+  "display": "standalone",
+  "background_color": "#f4f6f8",
+  "theme_color": "#154273",
+  "icons": [
+    {
+      "src": "/Incident/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/Incident/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/Incident/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
