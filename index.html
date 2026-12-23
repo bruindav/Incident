@@ -5,7 +5,17 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Incidenten Registratie - Operationeel Portaal Scheepvaart</title>
+    <meta name="theme-color" content="#154273" />
+    <link rel="icon" type="image/svg+xml" href="/Incident/icon.svg" />
+    <link rel="apple-touch-icon" href="/Incident/apple-touch-icon.png" />
+    <link rel="manifest" href="/Incident/manifest.json" />
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+      <script>
+      // Service worker registreren — nodig zodat Android de app als echte app installeert (geen caching, zie sw.js).
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", function () { navigator.serviceWorker.register("/Incident/sw.js").catch(function () {}); });
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
